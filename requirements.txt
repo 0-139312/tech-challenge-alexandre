@@ -16,3 +16,10 @@ black
 isort
 flake8
 pre-commit
+pandas
+scikit-learn
+joblib
+python-dotenv
+streamlit
+matplotlib
+seaborn
